@@ -78,12 +78,12 @@ But now they are read-only and can't be changed anymore.
 The plugin should now be fully working and automatically switching profiles.
 
 If you need to change a profile:
-First delete the (read-only) profile again.
-Then double click on the relevant streamDeckProfile file, that you exported previously.
-Now the profile will be back and not read-only anymore. (So, now it can't be used by the plugin anymore)
-Make the desired changes and then export again.
-Then delete the profile again .
-Select 'install profiles' again.
-Now your read-only profile should be back and the plugin should be working again.
+1. First delete the (read-only) profile again.
+1. Then double click on the relevant streamDeckProfile file, that you exported previously.
+1. Now the profile will be back and not read-only anymore. (So, now it can't be used by the plugin anymore)
+1. Make the desired changes and then export again.
+1. Then delete the profile again .
+1. Select 'install profiles' again.
+1. Now your read-only profile should be back and the plugin should be working again.
 
 Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups
