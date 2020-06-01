@@ -23,7 +23,8 @@ You only have to define the profiles that you actually need.
 Above state name needs to be part of the name of the profile (e.g. 'Elite Dangerous Hardpoints XL'),
 so that the plugin will know which profile to activate at which game state change.
 
-You will need at least two profiles.
+You will need at least two profiles:
+
 One profile for one of the above states and a profile with 'main' in the name that will be the default profile (e.g. 'Elite Dangerous Main XL'), if none of the configured state profiles are active..
 
 (If you don't use the profile feature, then you don't have to do anything)
