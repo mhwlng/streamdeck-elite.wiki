@@ -65,11 +65,11 @@ You may get asked to install all the profiles immediately:
 
 Or, you can always do this manually, by selecting 'more actions', scroll to the bottom and then click 'install profiles'.
 
-
+![](https://i.imgur.com/8JxqO7z.png)
 
 Now, the profiles, that you just deleted, should be back :
 
-
+![](https://i.imgur.com/3lF6IDp.png)
 
 But now they are read-only and can't be changed anymore.
 
