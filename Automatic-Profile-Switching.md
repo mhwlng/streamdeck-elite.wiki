@@ -43,7 +43,7 @@ Then, you need to export all the profiles to the plugin directory :
 
 ![](https://i.imgur.com/wrRUYxS.png)
 
-%appdata%\Elgato\StreamDeck\Plugins\com.mhwlng.elite.sdPlugin
+`%appdata%\Elgato\StreamDeck\Plugins\com.mhwlng.elite.sdPlugin`
 
 ![](https://i.imgur.com/R9yr3Am.png)
 
