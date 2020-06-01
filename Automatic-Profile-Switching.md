@@ -50,7 +50,7 @@ You can rename the profile, by double clicking in the profiles dialog box, befor
 
 Then edit the manifest.json file to tell the plugin, which profiles are now 'owned' by the plugin :
 
-
+![](https://i.imgur.com/s2zRJzj.png)
 
 The DeviceType field is important (0=Classic, 1=Mini, 2=XL)
 
@@ -61,7 +61,7 @@ Now, restart the streamdeck software so that the plugin is reloaded.
 
 You may get asked to install all the profiles immediately:
 
-
+![](https://i.imgur.com/Sc8Q1Hl.png)
 
 Or, you can always do this manually, by selecting 'more actions', scroll to the bottom and then click 'install profiles'.
 
