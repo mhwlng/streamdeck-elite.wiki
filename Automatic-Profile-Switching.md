@@ -35,15 +35,15 @@ However, if you have two of the same type of streamdeck, then they will all have
 The first step is to set up profiles normally, for all the desired in-game states.
 The name must contain one of above state names and there must be a profile with 'main' in the name :
 
-
+![](https://i.imgur.com/jNFHeWN.png)
 
 Then, you need to export all the profiles to the plugin directory :
 
-
+![](https://i.imgur.com/wrRUYxS.png)
 
 %appdata%\Elgato\StreamDeck\Plugins\com.mhwlng.elite.sdPlugin
 
-
+![](https://i.imgur.com/R9yr3Am.png)
 
 Make sure that you don't change the file name, when exporting or in explorer.
 You can rename the profile, by double clicking in the profiles dialog box, before exporting.
