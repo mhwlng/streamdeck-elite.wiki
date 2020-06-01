@@ -86,4 +86,4 @@ If you need to change a profile:
 1. Select 'install profiles' again.
 1. Now your read-only profile should be back and the plugin should be working again.
 
-Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups
+Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.
