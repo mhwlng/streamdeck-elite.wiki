@@ -53,7 +53,36 @@ You can rename the profile, by double clicking in the profiles dialog box, befor
 
 Then edit the manifest.json file to tell the plugin, which profiles are now 'owned' by the plugin :
 
-![](https://i.imgur.com/s2zRJzj.png)
+....
+....
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "4.6.1"
+  },
+  "Profiles": [
+	{
+		"Name":"Elite Dangerous Main XL",
+		"ReadOnly":true,
+		"DeviceType":2,
+		"DontAutoSwitchWhenInstalled":true
+	},
+	{
+		"Name":"Elite Dangerous GalaxyMap XL",
+		"ReadOnly":true,
+		"DeviceType":2,
+		"DontAutoSwitchWhenInstalled":true
+	},
+	{
+		"Name":"Elite Dangerous HardPoints XL",
+		"ReadOnly":true,
+		"DeviceType":2,
+		"DontAutoSwitchWhenInstalled":true
+	}
+  ]  
+}
+
+
+
 
 The DeviceType field is important (0=Classic, 1=Mini, 2=XL)
 
