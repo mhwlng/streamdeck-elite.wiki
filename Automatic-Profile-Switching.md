@@ -64,7 +64,7 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 		"Name":"Elite Dangerous Main XL",
 		"ReadOnly":true,
 		"DeviceType":2,
-		"DontAutoSwitchWhenInstalled":true
+		"DontAutoSwitchWhenInstalled":false
 	},
 	{
 		"Name":"Elite Dangerous GalaxyMap XL",
