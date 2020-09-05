@@ -52,7 +52,7 @@ Make sure that you don't change the file name, when exporting or in explorer.
 You can rename the profile, by double clicking in the profiles dialog box, before exporting.
 
 Then edit the manifest.json file to tell the plugin, which profiles are now 'owned' by the plugin :
-
+```
 ....
 ....
   "SDKVersion": 2,
@@ -80,7 +80,7 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 	}
   ]  
 }
-
+```
 
 
 
