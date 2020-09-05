@@ -14,13 +14,13 @@ The plugin will check the following in-game states, in this order and will activ
 
 **Unfortunately, it's not so easy to set up :**
 
-The reason is : that the elgato SDK only allows switching to profiles that are installed BY the plugin itself.
+The reason is : that the elgato SDK only allows switching to profiles that are installed BY the plugin itself.\
 And these profiles must be read-only.
 
 I.e. you won't be able to edit the profiles, without a few extra steps.
 
-You only have to define the profiles that you actually need.
-Above state name needs to be part of the name of the profile (e.g. 'Elite Dangerous Hardpoints XL'),
+You only have to define the profiles that you actually need.\
+Above state name needs to be part of the name of the profile (e.g. 'Elite Dangerous Hardpoints XL'),\
 so that the plugin will know which profile to activate at which game state change.
 
 You will need at least two profiles:
@@ -29,13 +29,13 @@ One profile for one of the above states and a profile with 'main' in the name th
 
 (If you don't use the profile feature, then you don't have to do anything)
 
-If you want to use profiles on different size steamdecks (classic/mini/xl) then you will need to set up separate profiles for each streamdeck model.
-You can have different states active for the different streamdeck models.
+If you want to use profiles on different size steamdecks (classic/mini/xl) then you will need to set up separate profiles for each streamdeck model.\
+You can have different states active for the different streamdeck models.\
 (e.g. you could set up a hardpoints profile, only for the classic streamdeck and not for the XL streamdeck)
 
 However, if you have two of the same type of streamdeck, then they will all have the same profiles.
 
-The first step is to set up profiles normally, for all the desired in-game states.
+The first step is to set up profiles normally, for all the desired in-game states.\
 The name must contain one of above state names and there must be a profile with 'main' in the name :
 
 ![](https://i.imgur.com/jNFHeWN.png)
@@ -48,7 +48,7 @@ Then, you need to export all the profiles to the plugin directory :
 
 ![](https://i.imgur.com/R9yr3Am.png)
 
-Make sure that you don't change the file name, when exporting or in explorer.
+Make sure that you don't change the file name, when exporting or in explorer.\
 You can rename the profile, by double clicking in the profiles dialog box, before exporting.
 
 Then edit the manifest.json file to tell the plugin, which profiles are now 'owned' by the plugin :
@@ -80,7 +80,7 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 
 The DeviceType field is important (0=Classic, 1=Mini, 2=XL)
 
-Then, you need to DELETE the profiles, that you just exported.
+Then, you need to DELETE the profiles, that you just exported.\
 This is an important step and at this point all your buttons will have disappeared.
 
 Now, restart the streamdeck software so that the plugin is reloaded.
