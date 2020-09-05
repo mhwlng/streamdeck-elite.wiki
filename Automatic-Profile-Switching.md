@@ -67,12 +67,6 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 		"DontAutoSwitchWhenInstalled":false
 	},
 	{
-		"Name":"Elite Dangerous GalaxyMap XL",
-		"ReadOnly":true,
-		"DeviceType":2,
-		"DontAutoSwitchWhenInstalled":true
-	},
-	{
 		"Name":"Elite Dangerous HardPoints XL",
 		"ReadOnly":true,
 		"DeviceType":2,
