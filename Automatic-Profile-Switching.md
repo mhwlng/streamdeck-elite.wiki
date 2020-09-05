@@ -99,6 +99,11 @@ Now, the profiles, that you just deleted, should be back :
 
 But now they are read-only and can't be changed anymore.
 
+The easiest way to check if a profile is read-only, select one of the profiles
+then try to drag an icon to another position
+If the profile is read-only, then it won't let you.
+(note that you can still change the title/function etc. on read-only profiles for some reason)
+
 The plugin should now be fully working and automatically switching profiles.
 
 If you need to change a profile:
