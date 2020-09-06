@@ -60,18 +60,18 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
     "MinimumVersion": "4.6.1"
   },
   "Profiles": [
-	{
-		"Name":"Elite Dangerous Main XL",
-		"ReadOnly":true,
-		"DeviceType":2,
-		"DontAutoSwitchWhenInstalled":false
-	},
-	{
-		"Name":"Elite Dangerous HardPoints XL",
-		"ReadOnly":true,
-		"DeviceType":2,
-		"DontAutoSwitchWhenInstalled":true
-	}
+    {
+      "Name":"Elite Dangerous Main XL",
+      "ReadOnly":true,
+      "DeviceType":2,
+      "DontAutoSwitchWhenInstalled":false
+    },
+    {
+      "Name":"Elite Dangerous HardPoints XL",
+      "ReadOnly":true,
+      "DeviceType":2,
+      "DontAutoSwitchWhenInstalled":true
+    }
   ]  
 }
 ```
