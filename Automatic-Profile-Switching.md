@@ -8,6 +8,7 @@ The plugin will check the following in-game states, in this order and will activ
 * InFighter
 * SrvTurret
 * InSRV
+* OnFoot (Odyssey)
 * AnalysisMode
 * CargoScoop
 * Hardpoints
