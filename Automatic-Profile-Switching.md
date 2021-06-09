@@ -86,13 +86,9 @@ This is an important step and at this point all your buttons will have disappear
 
 Now, restart the streamdeck software so that the plugin is reloaded.
 
-You may get asked to install all the profiles immediately:
+You should get asked to install all the profiles:
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
-
-Or, you can always do this manually, by selecting 'more actions', scroll to the bottom and then click 'install profiles'.
-
-![](https://i.imgur.com/8JxqO7z.png)
 
 Now, the profiles, that you just deleted, should be back :
 
