@@ -3,8 +3,8 @@ The plugin will check the following in-game states, in this order and will activ
 * GalaxyMap
 * SystemMap
 * Orrery
-* FSSMode
-* SAAMode
+* FSSMode (Full Spectrum System Scanner)
+* SAAMode (Detailed Surface Scanner)
 * InFighter
 * SrvTurret
 * InSRV
