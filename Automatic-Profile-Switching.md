@@ -60,13 +60,13 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
   "Profiles": [
     {
       "Name":"Elite Dangerous Main XL",
-      "ReadOnly":true,
+      "ReadOnly":false,
       "DeviceType":2,
       "DontAutoSwitchWhenInstalled":false
     },
     {
       "Name":"Elite Dangerous HardPoints XL",
-      "ReadOnly":true,
+      "ReadOnly":false,
       "DeviceType":2,
       "DontAutoSwitchWhenInstalled":true
     }
@@ -91,22 +91,6 @@ Now, the profiles, that you just deleted, should be back :
 
 ![](https://i.imgur.com/3lF6IDp.png)
 
-But now they are read-only and can't be changed anymore.
-
-The easiest way to check if a profile is read-only:\
-Select one of the profiles, then try to drag an icon to another position.\
-If the profile is read-only, then it won't let you.\
-(note that you can still change the title/function etc. on read-only profiles for some reason)
-
 The plugin should now be fully working and automatically switching profiles.
-
-If you need to change a profile:
-1. First delete the (read-only) profile again.
-1. Then double click on the relevant streamDeckProfile file, that you exported previously.
-1. Now the profile will be back and not read-only anymore. (So, now it can't be used by the plugin anymore)
-1. Make the desired changes and then export again.
-1. Then delete the profile again .
-1. Select 'install profiles' again.
-1. Now your read-only profile should be back and the plugin should be working again.
 
 **Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.**
