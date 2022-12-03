@@ -96,4 +96,6 @@ Now, all the profiles defined in manifest.json , that you just deleted, should b
 
 The plugin should now be fully working and automatically switching profiles.
 
+You can now edit all the profiles, without having to re-install the profiles again.
+
 **Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.**
