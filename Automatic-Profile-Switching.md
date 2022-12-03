@@ -93,7 +93,7 @@ Now, all the profiles defined in manifest.json , that you just deleted, should b
 
 The plugin should now be fully working and automatically switching profiles.
 
-Each automatic profile switch is logged in the pluginlog file.
+Each automatic profile switch is logged in the pluginlog.log file.
 
 You can now edit all the profiles, without having to re-install the profiles again.
 
