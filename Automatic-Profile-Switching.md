@@ -80,7 +80,7 @@ The DeviceType field is important (0=Classic, 1=Mini, 2=XL)
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
 
-When tere are no more profiles, restart streamdeck.exe
+When there are no more profiles in the streamdeck software, restart streamdeck.exe
 
 You should get asked to install all the profiles:
 
