@@ -15,7 +15,7 @@ The plugin will check the following in-game states and will activate any related
 
 The elgato SDK only allows switching to profiles that are installed BY the plugin itself.
 
-You only have to define the profiles that you actually need.
+You only have to define the profiles that you actually need.\
 Above state name needs to be part of the name of the profile (e.g. 'Elite Dangerous Hardpoints XL'),\
 so that the plugin will know which profile to activate at which game state change.
 
