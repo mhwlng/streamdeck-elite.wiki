@@ -76,7 +76,7 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 
 The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile App)
 
-Then, you need to DELETE the profiles, that you just exported.\
+Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
 
 Now, restart the streamdeck software so that the plugin is reloaded.
