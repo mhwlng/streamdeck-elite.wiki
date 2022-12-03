@@ -74,7 +74,7 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 
 **The order of these profiles in manifest.json is used to determine in what order the game state must be checked, to automatically switch profiles. Only the position of the 'Main' profile in the list doesn't matter.**
 
-The order of the profiles in manifest.json can be changed, after the profiles are installed. Restart streamdeck.exe after any change.
+The order of the profiles in manifest.json can be changed, AFTER the profiles are already installed. Restart streamdeck.exe after any change.
 
 The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile App)
 
