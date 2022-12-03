@@ -92,7 +92,7 @@ Now, all the profiles defined in manifest.json , that you just deleted, should b
 
 ![](https://i.imgur.com/3lF6IDp.png)
 
-**If you don't see all the profiles, RESTART the streamdeck software again!**
+**If you don't see ALL the profiles, RESTART the streamdeck software again!**
 
 The plugin should now be fully working and automatically switching profiles.
 
