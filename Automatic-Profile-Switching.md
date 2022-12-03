@@ -19,7 +19,7 @@ You only have to define the profiles that you actually need.\
 Above state name needs to be part of the name of the profile (e.g. 'Elite Dangerous Hardpoints XL'),\
 so that the plugin will know which profile to activate at which game state change.
 
-**Multiple state names can be added to one profile name. the prefix 'Inv' inverts the logic.**
+**Multiple state names can be added to one profile name. The prefix 'Inv' inverts the logic.**
 
 E.g. this profile name causes the profile to be activated only when cargo scoop is deployed and not in analysis mode :
 
