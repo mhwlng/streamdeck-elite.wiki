@@ -108,7 +108,7 @@ You can now edit all the profiles, without having to re-install the profiles aga
 Note that the previously exported files won't automatically be updated when you edit a profile! 
 
 
-The order of the profiles in manifest.json can be changed, AFTER the profiles are already installed.\
+The order of the profiles in manifest.json can be changed, AFTER the profiles are already installed, as long as the profile names are not changed.\
 Restart streamdeck.exe after any change.
 
 **Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.**
