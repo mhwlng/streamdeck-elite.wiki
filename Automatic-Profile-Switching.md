@@ -38,7 +38,7 @@ You can have different states active for the different streamdeck models.\
 However, if you have two of the same type of streamdeck, then they will all have the same profiles.
 
 The first step is to set up profiles normally, for all the desired in-game states.\
-The name must contain one of above state names and there must be a profile with 'main' in the name :
+The name must contain one or more of above state names and there must be a profile with 'main' in the name :
 
 ![](https://i.imgur.com/jNFHeWN.png)
 
