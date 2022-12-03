@@ -86,7 +86,7 @@ You should get asked to install all the profiles:
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
 
-Now, the profiles, that you just deleted, should be back :
+Now, all the profiles defined in manifest.json , that you just deleted, should be back :
 
 ![](https://i.imgur.com/3lF6IDp.png)
 
