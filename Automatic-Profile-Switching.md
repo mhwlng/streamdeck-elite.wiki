@@ -80,17 +80,19 @@ The DeviceType field is important (0=Classic, 1=Mini, 2=XL)
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
 
+When tere are no more profiles, restart streamdeck.exe
+
 You should get asked to install all the profiles:
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
 
-If not, double click the main .streamDeckProfile file.
+If this does not happen, double click the main .streamDeckProfile file.
 
 Now, all the profiles defined in manifest.json , that you just deleted, should be back :
 
 ![](https://i.imgur.com/3lF6IDp.png)
 
-**RESTART the streamdeck software if you don't see all the profiles.**
+**If you don't see all the profiles, RESTART the streamdeck software!**
 
 The plugin should now be fully working and automatically switching profiles.
 
