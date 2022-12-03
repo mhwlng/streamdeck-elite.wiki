@@ -80,7 +80,7 @@ The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile App)
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
 
-Now, restart the streamdeck software and  reinstall the plugin by double clicking the main .streamDeckProfile file.
+Now, restart the streamdeck software and  reinstall all the profiles by double clicking the main .streamDeckProfile file.
 
 You should get asked to install all the profiles:
 
