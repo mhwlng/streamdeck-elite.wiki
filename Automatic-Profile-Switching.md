@@ -72,7 +72,7 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 }
 ```
 
-**The order of these profiles in manifest.json is used to determine in what order the game state must be checked to automatically switch profiles. Only the position of the 'Main' profile in the list doesn't matter.**
+**The order of these profiles in manifest.json is used to determine in what order the game state must be checked, to automatically switch profiles. Only the position of the 'Main' profile in the list doesn't matter.**
 
 The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile App)
 
