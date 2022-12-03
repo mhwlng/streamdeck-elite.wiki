@@ -86,11 +86,11 @@ You should get asked to install all the profiles:
 
 If not, double click the main .streamDeckProfile file.
 
-**RESTART the streamdeck software if you don't see all the profiles.**
-
 Now, all the profiles defined in manifest.json , that you just deleted, should be back :
 
 ![](https://i.imgur.com/3lF6IDp.png)
+
+**RESTART the streamdeck software if you don't see all the profiles.**
 
 The plugin should now be fully working and automatically switching profiles.
 
