@@ -75,9 +75,6 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 **The order of these profiles in manifest.json is used to determine in what order the game state must be checked, to automatically switch profiles.\
 Only the position of the 'Main' profile in the list doesn't matter.**
 
-The order of the profiles in manifest.json can be changed, AFTER the profiles are already installed.\
-Restart streamdeck.exe after any change.
-
 The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile App)
 
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
@@ -97,5 +94,8 @@ Now, all the profiles defined in manifest.json , that you just deleted, should b
 The plugin should now be fully working and automatically switching profiles.
 
 You can now edit all the profiles, without having to re-install the profiles again.
+
+The order of the profiles in manifest.json can be changed, AFTER the profiles are already installed.\
+Restart streamdeck.exe after any change.
 
 **Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.**
