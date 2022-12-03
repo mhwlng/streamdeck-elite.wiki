@@ -13,9 +13,7 @@ The plugin will check the following in-game states, in this order and will activ
 * CargoScoop
 * Hardpoints
 
-**Unfortunately, it's not so easy to set up :**
-
-The reason is : that the elgato SDK only allows switching to profiles that are installed BY the plugin itself.
+The elgato SDK only allows switching to profiles that are installed BY the plugin itself.
 
 You only have to define the profiles that you actually need.
 Above state name needs to be part of the name of the profile (e.g. 'Elite Dangerous Hardpoints XL'),\
