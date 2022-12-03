@@ -80,11 +80,13 @@ The DeviceType field is important (0=Classic, 1=Mini, 2=XL)
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
 
-Now, restart the streamdeck software and  reinstall all the profiles by double clicking the main .streamDeckProfile file.
-
 You should get asked to install all the profiles:
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
+
+If not, double click the main .streamDeckProfile file.
+
+**RESTART the streamdeck software if you don't see all the profiles.**
 
 Now, all the profiles defined in manifest.json , that you just deleted, should be back :
 
