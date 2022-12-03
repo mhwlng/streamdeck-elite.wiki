@@ -25,7 +25,6 @@ E.g. this profile name causes the profile to be activated only when cargo scoop 
 
 `Elite Dangerous CargoScoop InvAnalysisMode XL`
 
-
 You will need at least two profiles:
 
 One profile for one of the above states and a profile with 'main' in the name that will be the default profile (e.g. 'Elite Dangerous Main XL'), if none of the configured state profiles are active..
