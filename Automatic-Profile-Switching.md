@@ -106,8 +106,7 @@ The plugin should now be fully working and automatically switching profiles.
 Each automatic profile switch is logged in the pluginlog.log file.
 
 You can now edit all the profiles, without having to re-install the profiles again.\
-Note that the previously exported files won't automatically be updated when you edit a profile! 
-
+Note that the previously exported profile files won't automatically be updated when you edit a profile! 
 
 The order of the profiles in manifest.json can be changed, AFTER the profiles are already installed, as long as the profile names are not changed.\
 Restart streamdeck.exe after any change.
