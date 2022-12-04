@@ -98,7 +98,8 @@ Now, all the profiles defined in manifest.json , that you just deleted, should b
 
 ![](https://i.imgur.com/3lF6IDp.png)
 
-**If you don't see ALL the profiles, RESTART the streamdeck software again!**
+**Don't start elite dangerous if you don't see ALL the profiles in the stream deck software, exactly as defined in the manifest file.\
+RESTART the streamdeck software again!**
 
 The plugin should now be fully working and automatically switching profiles.
 
