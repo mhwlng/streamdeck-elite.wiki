@@ -31,7 +31,7 @@ One profile for one of the above states and a profile with 'main' in the name th
 
 (If you don't use the profile feature, then you don't have to do anything)
 
-If you want to use profiles on different size steamdecks (classic/mini/xl) then you will need to set up separate profiles for each streamdeck model.\
+If you want to use profiles on different size steamdecks (classic/mini/xl/plus) then you will need to set up separate profiles for each streamdeck model.\
 You can have different states active for the different streamdeck models.\
 (e.g. you could set up a hardpoints profile, only for the classic streamdeck and not for the XL streamdeck)
 
@@ -59,7 +59,7 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 ....
   "SDKVersion": 2,
   "Software": {
-    "MinimumVersion": "4.6.1"
+    "MinimumVersion": "6.0"
   },
   "Profiles": [
     {
@@ -81,24 +81,24 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 **The order of these profiles in manifest.json is used to determine in what order the game state must be checked, to automatically switch profiles.\
 Only the position of the 'Main' profile in the list doesn't matter.**
 
-The DeviceType field is important (0=Classic, 1=Mini, 2=XL)
+The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 7=PLUS)
 
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
 
 When there are no more profiles in the streamdeck software, restart streamdeck.exe
 
-You should get asked to install all the profiles:
+You should get asked to install all the profiles (more than once, eif you have more than one type of streamdeck:
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
 
 If this does not happen, double click the main .streamDeckProfile file.
 
-Now, all the profiles defined in manifest.json , that you just deleted, should be back :
+Now, ALL the profiles defined in manifest.json , that you just deleted, should be back :
 
 ![](https://i.imgur.com/3lF6IDp.png)
 
-**Don't start elite dangerous if you don't see ALL the profiles in the stream deck software, exactly as defined in the manifest file.\
+**Don't start elite dangerous if you don't see ALL the profiles in the stream deck software, for ALL connected streamdeck models, exactly as defined in the manifest file.\
 RESTART the streamdeck software again!**
 
 The plugin should now be fully working and automatically switching profiles.
