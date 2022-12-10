@@ -88,7 +88,7 @@ This is an important step and at this point all your buttons will have disappear
 
 When there are no more profiles in the streamdeck software, restart streamdeck.exe
 
-You should get asked to install all the profiles (more than once, eif you have more than one type of streamdeck:
+You should get asked to install all the profiles (more than once, if you have more than one type of streamdeck:
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
 
