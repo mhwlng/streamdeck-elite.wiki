@@ -12,6 +12,37 @@ The plugin will check the following in-game states and will activate any related
 * AnalysisMode
 * CargoScoop
 * Hardpoints
+* BeingInterdicted
+* InMainShip
+* Landed
+* Supercruise
+* Docked
+* LandingGearDown
+* ShieldsUp
+* FlightAssistOff
+* InWing
+* LightsOn
+* SilentRunning
+* ScoopingFuel
+* SrvHandbrake
+* SrvUnderShip
+* SrvDriveAssist
+* FsdMassLocked
+* FsdCharging
+* FsdCooldown
+* LowFuel
+* Overheating
+* HasLatLong
+* IsInDanger
+* NightVision
+* FsdJump
+* SrvHighBeam
+* InTaxi
+* InMulticrew
+* GlideMode
+* TelepresenceMulticrew
+* PhysicalMulticrew
+* Fsdhyperdrivecharging
 
 The elgato SDK only allows switching to profiles that are installed BY the plugin itself.
 
