@@ -62,7 +62,7 @@ One profile for one of the above states and a profile with 'main' in the name th
 
 (If you don't use the profile feature, then you don't have to do anything)
 
-If you want to use profiles on different size steamdecks (classic/mini/xl/plus) then you will need to set up separate profiles for each streamdeck model.\
+If you want to use profiles on different size steamdecks (classic/mini/xl/plus/mobile) then you will need to set up separate profiles for each streamdeck model.\
 You can have different states active for the different streamdeck models.\
 (e.g. you could set up a hardpoints profile, only for the classic streamdeck and not for the XL streamdeck)
 
