@@ -112,7 +112,7 @@ Then edit the manifest.json file to tell the plugin, which profiles are now 'own
 **The order of these profiles in manifest.json is used to determine in what order the game state must be checked, to automatically switch profiles.\
 Only the position of the 'Main' profile in the list doesn't matter.**
 
-The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 7=PLUS)
+The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile, 7=PLUS)
 
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
