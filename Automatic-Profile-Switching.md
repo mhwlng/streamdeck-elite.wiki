@@ -117,7 +117,8 @@ The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile, 7=PLUS)
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
 
-You need to have one random profile for each streamdeck 'default' with one button from this plugin on it. that profiles should be the current profile.
+You need to have one random profile for each streamdeck (e.g. called 'default profile') with at least one button from this plugin on it. 
+That profile should be the active profile.
 
 When there are no more profiles, that are defined in the manifest, in the streamdeck software, restart streamdeck.exe
 
@@ -126,7 +127,7 @@ You should get asked to install all the profiles (more than once, if you have mo
 ![](https://i.imgur.com/Sc8Q1Hl.png)
 
 If this does not happen, double click the main .streamDeckProfile file. 
-Or check that there is another profile active that has at least one button from this plugin on it.
+Or check that there is a default profile active, that has at least one button from this plugin on it.
 
 Now, ALL the profiles defined in manifest.json , that you just deleted, should be back :
 
