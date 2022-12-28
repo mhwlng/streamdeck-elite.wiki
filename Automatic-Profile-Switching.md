@@ -117,7 +117,7 @@ The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile, 7=PLUS)
 Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
 This is an important step and at this point all your buttons will have disappeared.
 
-You need to have one random profile for each streamdeck (e.g. called 'default profile') with at least one button from this plugin on it. 
+You need to have one random profile, that is not in the manifest, for each streamdeck (e.g. called 'default profile') with at least one button from this plugin on it. 
 That profile should be the active profile.
 
 When there are no more profiles, that are defined in the manifest, in the streamdeck software, restart streamdeck.exe
