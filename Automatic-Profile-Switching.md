@@ -152,8 +152,9 @@ Restart streamdeck.exe after any change.
 
 ---
 
-If you require different profile switching for multiple streamdecks of the same type
-First check the plugin log.
+If you require different profile switching for multiple streamdecks of the same type :
+
+First check the plugin log :
 
 It will contain all the device id's
 ```
