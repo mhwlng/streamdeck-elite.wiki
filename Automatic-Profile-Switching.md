@@ -150,6 +150,8 @@ Restart streamdeck.exe after any change.
 
 **Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.**
 
+---
+
 If you require different profile switching for multiple streamdecks of the same type
 First check the plugin log.
 
