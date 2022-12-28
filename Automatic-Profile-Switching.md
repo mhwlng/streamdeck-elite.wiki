@@ -66,7 +66,7 @@ If you want to use profiles on different size steamdecks (classic/mini/xl/plus/m
 You can have different states active for the different streamdeck models.\
 (e.g. you could set up a hardpoints profile, only for the classic streamdeck and not for the XL streamdeck)
 
-However, if you have two of the same type of streamdeck, then they will all have the same profiles.
+However, if you have two of the same type of streamdeck, then they will all have the same profiles UNLESS you add the last 6 digits of the device id to the profile name. (see below)
 
 The first step is to set up profiles normally, for all the desired in-game states.\
 The name must contain one or more of above state names and there must be a profile with 'main' in the name :
@@ -149,3 +149,49 @@ The order of the profiles in manifest.json can be changed, AFTER the profiles ar
 Restart streamdeck.exe after any change.
 
 **Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.**
+
+If you require different profile switching for multiple streamdecks of the same type
+First check the plugin log.
+
+It will contain all the device id's
+```
+[Id: 49C5DB3C77BEDDEB4EE9DA88ED76CF59 Type: StreamDeckXL Size: Rows: 4 Columns: 8]
+[Id: 8F9F54D3085E17917873D7BA481EA6B7 Type: StreamDeckPlus Size: Rows: 2 Columns: 4]
+[Id: 8403C4817A9F3533236625316AE80F1A Type: StreamDeckClassic Size: Rows: 3 Columns: 5] 
+[Id: A2F05B845C24AD67556305C9EE9CA0DC Type: StreamDeckClassic Size: Rows: 3 Columns: 5]
+```
+
+Then add the last 6 digits of the Id to the profile name and the manifest
+
+```
+"Profiles": [
+
+    {
+      "Name":"Main 9CA0DC",
+      "ReadOnly":false,
+      "DeviceType":0,
+      "DontAutoSwitchWhenInstalled":true
+    },
+    {
+      "Name":"SystemMap 9CA0DC",
+      "ReadOnly":false,
+      "DeviceType":0,
+      "DontAutoSwitchWhenInstalled":true
+    },
+    {
+      "Name":"Main E80F1A",
+      "ReadOnly":false,
+      "DeviceType":0,
+      "DontAutoSwitchWhenInstalled":true
+    },
+    {
+      "Name":"GalaxyMap E80F1A",
+      "ReadOnly":false,
+      "DeviceType":0,
+      "DontAutoSwitchWhenInstalled":true
+    }
+  ]  
+```
+
+
+
