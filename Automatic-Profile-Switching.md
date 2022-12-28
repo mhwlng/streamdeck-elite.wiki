@@ -164,7 +164,7 @@ It will contain all the device id's
 [Id: A2F05B845C24AD67556305C9EE9CA0DC Type: StreamDeckClassic Size: Rows: 3 Columns: 5]
 ```
 
-Then add the last 6 digits of the Id to the profile name and the manifest
+Then add the last 6 digits of the Id to the profile name and the manifest :
 
 ```
 "Profiles": [
