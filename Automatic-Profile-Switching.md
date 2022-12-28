@@ -126,10 +126,13 @@ You should get asked to install all the profiles (more than once, if you have mo
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
 
+sometimes triggering an automatic profile switch, will display the installation popup.
+
 If this does not happen, double click the main .streamDeckProfile file. 
 Or check that there is a default profile active, that has at least one button from this plugin on it.
 
-sometimes triggering an automatic profile switch, will display the installation popup.
+If there are multiple streamdecks of the same type, then the profiles may be installed on only one of the streamdecks. 
+The installation popup for the remaining streamdecks can appear when triggering an automatic profile switch.
 
 Now, ALL the profiles defined in manifest.json , that you just deleted, should be back :
 
