@@ -114,47 +114,6 @@ Only the position of the 'Main' profile in the list doesn't matter.**
 
 The DeviceType field is important (0=Classic, 1=Mini, 2=XL, 3=Mobile, 7=PLUS)
 
-Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
-This is an important step and at this point all your buttons will have disappeared.
-
-You need to have one random profile, that is not in the manifest, for each streamdeck (e.g. called 'default profile') with at least one button from this plugin on it. 
-That profile should be the active profile.
-
-When there are no more profiles, that are defined in the manifest, in the streamdeck software, restart streamdeck.exe
-
-You should get asked to install all the profiles (more than once, if you have more than one type of streamdeck:
-
-![](https://i.imgur.com/Sc8Q1Hl.png)
-
-sometimes triggering an automatic profile switch, will display the installation popup.
-
-If this does not happen, double click the main .streamDeckProfile file. 
-Or check that there is a default profile active, that has at least one button from this plugin on it.
-
-If there are multiple streamdecks of the same type, then the profiles may be installed on only one of the streamdecks. 
-The installation popup for the remaining streamdecks can appear when triggering an automatic profile switch.
-
-Now, ALL the profiles defined in manifest.json , that you just deleted, should be back :
-
-![](https://i.imgur.com/3lF6IDp.png)
-
-**Don't start elite dangerous if you don't see ALL the profiles in the stream deck software, for ALL connected streamdeck models, exactly as defined in the manifest file.\
-RESTART the streamdeck software again!**
-
-The plugin should now be fully working and automatically switching profiles.
-
-Each automatic profile switch is logged in the pluginlog.log file.
-
-You can now edit all the profiles, without having to re-install the profiles again.\
-Note that the previously exported profile files won't automatically be updated when you edit a profile! 
-
-The order of the profiles in manifest.json can be changed, AFTER the profiles are already installed, as long as the profile names are not changed.\
-Restart streamdeck.exe after any change.
-
-**Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.**
-
----
-
 If you require different profile switching for multiple streamdecks of the same type :
 
 First check the plugin log :
@@ -198,6 +157,46 @@ Then add the last 6 digits of the Id to the profile name and the manifest :
     }
   ]  
 ```
+
+Then, you need to DELETE the profiles, that you just exported, in streamdeck\preferences\profiles.\
+This is an important step and at this point all your buttons will have disappeared.
+
+You need to have one random profile, that is not in the manifest, for each streamdeck (e.g. called 'default profile') with at least one button from this plugin on it. 
+That profile should be the active profile.
+
+When there are no more profiles, that are defined in the manifest, in the streamdeck software, restart streamdeck.exe
+
+You should get asked to install all the profiles (more than once, if you have more than one type of streamdeck:
+
+![](https://i.imgur.com/Sc8Q1Hl.png)
+
+sometimes triggering an automatic profile switch, will display the installation popup.
+
+If this does not happen, double click the main .streamDeckProfile file. 
+Or check that there is a default profile active, that has at least one button from this plugin on it.
+
+If there are multiple streamdecks of the same type, then the profiles may be installed on only one of the streamdecks. 
+The installation popup for the remaining streamdecks can appear when triggering an automatic profile switch.
+
+Now, ALL the profiles defined in manifest.json , that you just deleted, should be back :
+
+![](https://i.imgur.com/3lF6IDp.png)
+
+**Don't start elite dangerous if you don't see ALL the profiles in the stream deck software, for ALL connected streamdeck models, exactly as defined in the manifest file.\
+RESTART the streamdeck software again!**
+
+The plugin should now be fully working and automatically switching profiles.
+
+Each automatic profile switch is logged in the pluginlog.log file.
+
+You can now edit all the profiles, without having to re-install the profiles again.\
+Note that the previously exported profile files won't automatically be updated when you edit a profile! 
+
+The order of the profiles in manifest.json can be changed, AFTER the profiles are already installed, as long as the profile names are not changed.\
+Restart streamdeck.exe after any change.
+
+**Note that when you uninstall the plugin, the profile export files and manifest.json modifications will be gone, so keep backups.**
+
 
 
 
