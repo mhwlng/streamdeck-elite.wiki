@@ -170,7 +170,7 @@ You should get asked to install all the profiles (more than once, if you have mo
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
 
-sometimes triggering an automatic profile switch, will display the installation popup.
+#sometimes you have to start elite and force an automatic profile switch, before the installation popup will appear.
 
 If this does not happen, double click the main .streamDeckProfile file. 
 Or check that there is a default profile active, that has at least one button from this plugin on it.
