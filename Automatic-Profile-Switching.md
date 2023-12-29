@@ -180,7 +180,7 @@ You should get asked to install all the profiles (more than once, if you have mo
 
 **Sometimes you have force an automatic profile switch in the game, before the installation popup will appear.**
 
-** you may need to restart streamdeck.exe twice before you see the profiles in the profiles tab**
+**you may need to restart streamdeck.exe twice before you see the profiles in the profiles tab**
 
 If there are multiple streamdecks of the same type, then the profiles may be installed on only one of the streamdecks. 
 The installation popup for the remaining streamdecks can appear when triggering an automatic profile switch.
