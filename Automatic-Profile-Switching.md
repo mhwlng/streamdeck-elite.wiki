@@ -1,5 +1,13 @@
 The plugin will check the following in-game states and will activate any related profile (optional) :
 
+* InternalPanel
+* InvInternalPanel
+* ExternalPanel
+* InvExternalPanel
+* CommsPanel
+* InvCommsPanel
+* RolePanel
+* InvRolePanel
 * GalaxyMap
 * SystemMap
 * Orrery
