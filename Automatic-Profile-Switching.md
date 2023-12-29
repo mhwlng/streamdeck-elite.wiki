@@ -178,10 +178,7 @@ You should get asked to install all the profiles (more than once, if you have mo
 
 ![](https://i.imgur.com/Sc8Q1Hl.png)
 
-**Sometimes you have to start elite and force an automatic profile switch, before the installation popup will appear.**
-
-If this does not happen, double click the main .streamDeckProfile file. 
-Or check that there is a default profile active, that has at least one button from this plugin on it.
+**Sometimes you have force an automatic profile switch in the game, before the installation popup will appear.**
 
 If there are multiple streamdecks of the same type, then the profiles may be installed on only one of the streamdecks. 
 The installation popup for the remaining streamdecks can appear when triggering an automatic profile switch.
@@ -189,9 +186,6 @@ The installation popup for the remaining streamdecks can appear when triggering 
 Now, ALL the profiles defined in manifest.json , that you just deleted, should be back :
 
 ![](https://i.imgur.com/3lF6IDp.png)
-
-**Don't start elite dangerous if you don't see ALL the profiles in the stream deck software, for ALL connected streamdeck models, exactly as defined in the manifest file.\
-RESTART the streamdeck software again!**
 
 The plugin should now be fully working and automatically switching profiles.
 
