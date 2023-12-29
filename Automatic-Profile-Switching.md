@@ -172,7 +172,7 @@ This is an important step and at this point all your buttons will have disappear
 You need to have one random profile, that is not in the manifest, for each streamdeck (e.g. called 'default profile') with at least one button from this plugin on it. 
 That profile should be the active profile.
 
-When there are no more profiles, that are defined in the manifest, in the streamdeck software, restart streamdeck.exe
+When there are no more profiles, that are defined in the manifest, in the streamdeck software, FIRST START The Game, THEN restart streamdeck.exe
 
 You should get asked to install all the profiles (more than once, if you have more than one type of streamdeck:
 
